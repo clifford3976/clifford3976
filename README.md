@@ -1,31 +1,36 @@
-\<h1 align="center">Clifford Jeffrey Millien\</h1>
 
-\<h3 align="center">Statistical Computing | Data Science | Machine Learning | Operations Research\</h3>
+# Clifford Jeffrey Millien
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/M.Sc.-Statistical%20Computing-003366?style=for-the-badge](https://img.shields.io/badge/M.Sc.-Statistical%20Computing-003366?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Institution-CIMAT-0077B5?style=for-the-badge](https://img.shields.io/badge/Institution-CIMAT-0077B5?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Location-Monterrey%2C%20Mexico-success?style=for-the-badge](https://img.shields.io/badge/Location-Monterrey%2C%20Mexico-success?style=for-the-badge)"/>
-\</p>
+### Systems and Computer Engineer | M.Sc. Student in Statistical Computing
+
+**Data Science · Machine Learning · Operations Research · Mathematical Optimization**
+
+![CIMAT](https://img.shields.io/badge/Institution-CIMAT-003366?style=for-the-badge)
+![Mexico](https://img.shields.io/badge/Location-Monterrey%2C%20Mexico-00875A?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/clifford-jeffrey-millien-481539270)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cliffordjeffrey3976@gmail.com)
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Master's student in Statistical Computing at the Center for Research in Mathematics (CIMAT), Monterrey, Mexico, with a background in software development and a strong interest in mathematical modeling, statistical analysis, and computational optimization.
+I am a Systems and Computer Engineer and a Master's student in Statistical Computing at the Center for Research in Mathematics (CIMAT), Monterrey, Mexico.
 
-My academic and research interests focus on combining mathematics, statistics, and computer science to develop solutions to real-world problems.
+My background combines software engineering, mathematics, statistics, and computational methods, with a strong interest in developing data-driven and optimization-based solutions to real-world problems.
 
-My current thesis research focuses on facility location optimization for early epidemiological outbreak detection in northeastern Haiti, with an emphasis on healthcare accessibility and public health decision-making.
+My current thesis research focuses on facility location optimization for early epidemiological outbreak detection in northeastern Haiti, emphasizing healthcare accessibility and public health decision-making.
 
 ## 🎓 Education
 
-**M.Sc. in Statistical Computing**
-Center for Research in Mathematics (CIMAT) — Monterrey, Mexico
-Currently pursuing
+**M.Sc. in Statistical Computing — Currently pursuing**
 
-**Undergraduate Studies**
-Universidad Católica Nordestana (UCNE) — Dominican Republic
+Center for Research in Mathematics (CIMAT)  
+Monterrey, Mexico
+
+**Degree in Systems and Computer Engineering**
+
+Universidad Católica Nordestana (UCNE)  
+Dominican Republic
 
 ## 🔬 Research & Professional Interests
 
@@ -38,34 +43,42 @@ Universidad Católica Nordestana (UCNE) — Dominican Republic
 - Public Health Analytics
 - Scientific Computing
 
-## 🛠️ Languages & Technologies
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
+### Data Science & Machine Learning
 
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Tidyverse](https://img.shields.io/badge/Tidyverse-1A162D?style=for-the-badge&logo=tidyverse&logoColor=white)
 
-\
+### Web Development & Databases
 
-
-### Data Science & Statistical Computing
-
-
-
-
-
-\
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Development & Research Tools
 
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 
-
-
-
-
-\
-
+---
 
 ## 🚀 Featured Projects
 
@@ -80,7 +93,7 @@ Comparative study of Q-Learning, Dyna-Q, and Prioritized Sweeping for autonomous
 
 **Technologies:** Python, Reinforcement Learning, Simulation.
 
-[Explore Repository](https://github.com/clifford3976/robot_almacen_rl)
+[View Project](https://github.com/clifford3976/robot_almacen_rl)
 
 ### 🧠 AutoML — Hyperparameter Optimization
 
@@ -92,7 +105,7 @@ Theoretical and experimental comparison of hyperparameter optimization strategie
 
 **Technologies:** Python, Scikit-learn, AutoML, Jupyter.
 
-[Explore Repository](https://github.com/clifford3976/automl-hyperparameter-optimization)
+[View Project](https://github.com/clifford3976/automl-hyperparameter-optimization)
 
 ### 📊 Banking Customer Profiling — MDS & GLM
 
@@ -105,22 +118,26 @@ Multivariate statistical analysis of 13,860 banking customers using dimensionali
 
 **Technologies:** R, Multivariate Statistics, Statistical Modeling.
 
-[Explore Repository](https://github.com/clifford3976/banking-customer-profiling-mds-glm)
+[View Project](https://github.com/clifford3976/banking-customer-profiling-mds-glm)
 
-## 📚 Academic Portfolio
+---
 
-| Repository                                                                                       | Description                                                                                       |
-| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
-| [Master's Coursework](https://github.com/clifford3976/master-coursework)                         | 15 graduate-level assignments in Data Science, Statistical Modeling, and Multivariate Statistics. |
-| [University Coursework](https://github.com/clifford3976/university-coursework)                   | Collection of 22 undergraduate academic projects and programming assignments.                     |
-| [Clothing Sales Management System](https://github.com/clifford3976/clothing-sales-system-csharp) | Sales, inventory, customer management, and billing system developed using C# and MySQL.           |
-| [Web-Based Sales Management System](https://github.com/clifford3976/sales-management-system-web) | Web application developed using HTML, JavaScript, Bootstrap, and MySQL.                           |
+## 📚 Academic & Software Development Portfolio
 
-## 📈 GitHub Activity
+| Repository | Description |
+|---|---|
+| [Master's Coursework](https://github.com/clifford3976/master-coursework) | 15 graduate-level assignments in Data Science, Statistical Modeling, and Multivariate Statistics. |
+| [University Coursework](https://github.com/clifford3976/university-coursework) | Collection of 22 undergraduate academic projects and programming assignments. |
+| [Clothing Sales Management System](https://github.com/clifford3976/clothing-sales-system-csharp) | Sales, inventory, customer management, and billing system using C# and MySQL. |
+| [Web-Based Sales Management System](https://github.com/clifford3976/sales-management-system-web) | Web application developed using HTML, JavaScript, Bootstrap, and MySQL. |
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=clifford3976&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=clifford3976\&show_icons=true\&theme=transparent\&hide_border=true)" alt="GitHub statistics"/> \</p>
+## 📈 Portfolio Highlights
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=clifford3976&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=clifford3976\&layout=compact\&theme=transparent\&hide_border=true)" alt="Most used languages"/> \</p>
+![Projects](https://img.shields.io/badge/Public%20Repositories-7-0077B5?style=for-the-badge)
+![Graduate](https://img.shields.io/badge/Graduate%20Assignments-15-2E8B57?style=for-the-badge)
+![Undergraduate](https://img.shields.io/badge/Undergraduate%20Projects-22-6A5ACD?style=for-the-badge)
+![Experiments](https://img.shields.io/badge/RL%20Experiments-45-E67E22?style=for-the-badge)
+![Episodes](https://img.shields.io/badge/Training%20Episodes-900K-003366?style=for-the-badge)
 
 ## 🌎 Languages
 
@@ -131,9 +148,13 @@ Multivariate statistical analysis of 13,860 banking customers using dimensionali
 
 ## 📫 Contact
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Clifford%20Jeffrey%20Millien-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/clifford-jeffrey-millien-481539270)
 
+[![Gmail](https://img.shields.io/badge/Gmail-cliffordjeffrey3976%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cliffordjeffrey3976@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-clifford3976-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/clifford3976)
 
 ---
 
-\<p align="center">   \<i>Connecting mathematics, statistics, and computing to solve real-world problems.\</i> \</p>
+*Connecting mathematics, statistics, and computing to solve real-world problems.*
 
